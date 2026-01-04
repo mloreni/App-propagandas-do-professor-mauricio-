@@ -1,0 +1,16 @@
+
+{
+  "short_name": "Propagandas Maurício",
+  "name": "App de Propagandas do Professor Maurício",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3050/3050415.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4f46e5",
+  "background_color": "#f8fafc"
+}

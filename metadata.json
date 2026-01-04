@@ -1,0 +1,7 @@
+{
+  "name": "App de Propagandas do Professor Maurício",
+  "description": "Crie comerciais profissionais com locução de IA, trilhas sonoras e sincronização de fotos.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
